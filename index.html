@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1  id="sname"></h1>
+    <button onclick="chanename()">Start</button>
+    <script>
+          const studentNames = [
+            "Alice Johnson", "Bob Smith", "Charlie Davis", "Diana Evans", "Ethan Brown",
+            "Fiona Clark", "George Miller", "Hannah Wilson", "Ian Taylor", "Julia Lewis",
+            "Kevin Harris", "Laura Allen", "Mike Walker", "Nina Young", "Oscar Hall",
+            "Paula Adams", "Quentin Wright", "Rachel Scott", "Sam King", "Tina Green",
+            "Umar Baker", "Vera Gonzalez", "Will Carter", "Xena Phillips", "Yusuf Mitchell",
+            "Zara Roberts", "Amber Foster", "Brandon Ward", "Chloe Morgan", "Derek Cox",
+            "Emily Reed", "Frankie Howard", "Grace Bell", "Harry Ross", "Isla Bailey",
+            "Jack Rivera", "Kylie Cooper", "Liam Richardson", "Mia Simmons", "Noah Bennett",
+            "Olivia Jenkins", "Parker Gray", "Queen Lynch", "Riley Perry", "Sophie Powell",
+            "Thomas James", "Uma Stevenson", "Victor Price", "Wendy Ford", "Zane Barnes"
+        ];
+            function chanename() {
+            var i=0;
+            setInterval(() => {
+            let sname = document.getElementById("sname")
+            sname.innerText=studentNames[i];
+             i++;
+             if (i==50) {
+                i=0;
+             }
+                
+            }, 1000);    
+            }
+    </script>
+</body>
+</html>
